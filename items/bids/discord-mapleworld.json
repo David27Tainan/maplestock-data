@@ -1,0 +1,5402 @@
+{
+  "su_0095": [
+    {
+      "t": "2026-08-01T00:00:00Z",
+      "p": 25000,
+      "server": "maple-sidesria",
+      "attribute": "+25敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 25
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "+15命中"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": "20敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 20
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "20敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 20
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 15000,
+      "server": "maple-sidesria",
+      "attribute": "+22敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 22
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "+12命中"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 1800,
+      "server": "maple-sidesria",
+      "attribute": "+5敏 3命",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 5
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "3命"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-04T00:00:00Z",
+      "p": 2500,
+      "server": "maple-gugu",
+      "attribute": "15敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 15
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-06T00:00:00Z",
+      "p": 7500,
+      "server": "maple-sidesria",
+      "attribute": "19敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 19
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 15000,
+      "server": "maple-sidesria",
+      "attribute": "+20敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 20
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 55000,
+      "server": "maple-gugu",
+      "attribute": "+25敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 25
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-12T00:00:00Z",
+      "p": 30000,
+      "server": "maple-gugu",
+      "attribute": "+25敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 25
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 31000,
+      "server": "maple-sidesria",
+      "attribute": "+24敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 24
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "+13命中"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-15T00:00:00Z",
+      "p": 1000,
+      "server": "maple-sidesria",
+      "attribute": "5敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 5
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 2500,
+      "server": "maple-sidesria",
+      "attribute": "5敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 5
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 2500,
+      "server": "maple-sidesria",
+      "attribute": "5敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 5
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 35000,
+      "server": "maple-sidesria",
+      "attribute": "+22敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 22
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "+12命中"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-17T00:00:00Z",
+      "p": 13000,
+      "server": "maple-gugu",
+      "attribute": "20敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 20
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-20T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "19敏",
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": true,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-24T00:00:00Z",
+      "p": 12000,
+      "server": "maple-gugu",
+      "attribute": "21敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 21
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-27T00:00:00Z",
+      "p": 12000,
+      "server": "maple-gugu",
+      "attribute": "22敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 22
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-28T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": "20敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 20
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "11命中"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-01T00:00:00Z",
+      "p": 9000,
+      "server": "maple-sidesria",
+      "attribute": "21敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 21
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ag_0030": [
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 8000,
+      "server": "maple-gugu",
+      "attribute": "4幸",
+      "ad": 36,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 4
+        },
+        {
+          "stat": "AD",
+          "value": 36
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": "35AD",
+      "ad": 35,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 35
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-26T00:00:00Z",
+      "p": 8888,
+      "server": "maple-sidesria",
+      "attribute": "36AD",
+      "ad": 36,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 36
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-28T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": "4幸",
+      "ad": 36,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 4
+        },
+        {
+          "stat": "AD",
+          "value": 36
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-04T00:00:00Z",
+      "p": 1000,
+      "server": "maple-sidesria",
+      "attribute": "35AD",
+      "ad": 35,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 35
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-14T00:00:00Z",
+      "p": 4000,
+      "server": "maple-sidesria",
+      "attribute": "47攻",
+      "ad": 47,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 47
+        },
+        {
+          "stat": "幸",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-17T00:00:00Z",
+      "p": 8000,
+      "server": "maple-gugu",
+      "attribute": "38攻",
+      "ad": 38,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 38
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-21T00:00:00Z",
+      "p": 17000,
+      "server": "maple-sidesria",
+      "attribute": "48AD",
+      "ad": 48,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 48
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-21T00:00:00Z",
+      "p": 100,
+      "server": "maple-sidesria",
+      "attribute": "34AD",
+      "ad": 34,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 34
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-24T00:00:00Z",
+      "p": 2000,
+      "server": "maple-gugu",
+      "attribute": "5幸 34攻",
+      "ad": 34,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 5
+        },
+        {
+          "stat": "AD",
+          "value": 34
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-02T00:00:00Z",
+      "p": 500,
+      "server": "maple-sidesria",
+      "attribute": "35攻",
+      "ad": 35,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 35
+        },
+        {
+          "stat": "幸",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "s2_0018": [
+    {
+      "t": "2026-09-17T00:00:00Z",
+      "p": 6400,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-26T00:00:00Z",
+      "p": 6000,
+      "server": "maple-gugu",
+      "attribute": "88攻",
+      "ad": 88,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 88
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-05T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "85AD",
+      "ad": 85,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 85
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "bo_0018": [
+    {
+      "t": "2026-08-15T00:00:00Z",
+      "p": 6200,
+      "server": "maple-gugu",
+      "attribute": "81AD",
+      "ad": 81,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 81
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "+10移速"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-18T00:00:00Z",
+      "p": 500,
+      "server": "maple-sidesria",
+      "attribute": "10移速",
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "10移速"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-06T00:00:00Z",
+      "p": 4200,
+      "server": "maple-sidesria",
+      "attribute": "92AD",
+      "ad": 92,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 92
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ag_0033": [
+    {
+      "t": "2026-09-02T00:00:00Z",
+      "p": 5000,
+      "server": "maple-gugu",
+      "attribute": "6幸",
+      "ad": 35,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 6
+        },
+        {
+          "stat": "AD",
+          "value": 35
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-06T00:00:00Z",
+      "p": 6000,
+      "server": "maple-sidesria",
+      "attribute": "7幸",
+      "ad": 47,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 7
+        },
+        {
+          "stat": "AD",
+          "value": 47
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "sw_0034": [
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 1000,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-07T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": "+1AD 84AD",
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": true,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ag_0027": [
+    {
+      "t": "2026-08-05T00:00:00Z",
+      "p": 700,
+      "server": "maple-sidesria",
+      "attribute": "32攻 4敏",
+      "ad": 32,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 32
+        },
+        {
+          "stat": "敏",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 10000,
+      "server": "maple-gugu",
+      "attribute": "43AD 4敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": true,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 35000,
+      "server": "maple-gugu",
+      "attribute": "45AD",
+      "ad": 45,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 45
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 5200,
+      "server": "maple-gugu",
+      "attribute": "42AD",
+      "ad": 42,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 42
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-26T00:00:00Z",
+      "p": 6000,
+      "server": "maple-sidesria",
+      "attribute": "44攻",
+      "ad": 44,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 44
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-27T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "45AD 4敏",
+      "ad": 45,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 45
+        },
+        {
+          "stat": "敏",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-30T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "45攻",
+      "ad": 45,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 45
+        },
+        {
+          "stat": "敏",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-31T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": "4敏",
+      "ad": 34,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 4
+        },
+        {
+          "stat": "AD",
+          "value": 34
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-08T00:00:00Z",
+      "p": 16500,
+      "server": "maple-gugu",
+      "attribute": "47AD",
+      "ad": 47,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 47
+        },
+        {
+          "stat": "幸",
+          "value": 1
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-14T00:00:00Z",
+      "p": 4500,
+      "server": "maple-sidesria",
+      "attribute": "44AD",
+      "ad": 44,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 44
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-15T00:00:00Z",
+      "p": 9000,
+      "server": "maple-sidesria",
+      "attribute": "46攻",
+      "ad": 46,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 46
+        },
+        {
+          "stat": "敏",
+          "value": 3
+        },
+        {
+          "stat": "幸",
+          "value": 1
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-18T00:00:00Z",
+      "p": 500,
+      "server": "maple-sidesria",
+      "attribute": "44攻",
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": true,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-20T00:00:00Z",
+      "p": 12500,
+      "server": "maple-sidesria",
+      "attribute": "47ad",
+      "ad": 47,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 47
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-22T00:00:00Z",
+      "p": 1200,
+      "server": "maple-sidesria",
+      "attribute": "42AD",
+      "ad": 42,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 42
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-10T00:00:00Z",
+      "p": 15000,
+      "server": "maple-sidesria",
+      "attribute": "48攻",
+      "ad": 48,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 48
+        },
+        {
+          "stat": "敏",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "po_we062": [
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 98000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-04T00:00:00Z",
+      "p": 51000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-05T00:00:00Z",
+      "p": 32000,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 35000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 38000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 39000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-18T00:00:00Z",
+      "p": 50000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-27T00:00:00Z",
+      "p": 45000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-15T00:00:00Z",
+      "p": 62000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-20T00:00:00Z",
+      "p": 52000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-21T00:00:00Z",
+      "p": 50000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-27T00:00:00Z",
+      "p": 15000,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-08T00:00:00Z",
+      "p": 10000,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-12T00:00:00Z",
+      "p": 11781,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-12T00:00:00Z",
+      "p": 8000,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ag_0028": [
+    {
+      "t": "2026-09-20T00:00:00Z",
+      "p": 1000,
+      "server": "maple-sidesria",
+      "attribute": "4幸",
+      "ad": 33,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 4
+        },
+        {
+          "stat": "AD",
+          "value": 33
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-26T00:00:00Z",
+      "p": 500,
+      "server": "maple-sidesria",
+      "attribute": "45ad",
+      "ad": 45,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 45
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-10-06T00:00:00Z",
+      "p": 2000,
+      "server": "maple-gugu",
+      "attribute": "4幸",
+      "ad": 34,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 4
+        },
+        {
+          "stat": "AD",
+          "value": 34
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "gl_0001": [
+    {
+      "t": "2026-08-01T00:00:00Z",
+      "p": 18000,
+      "server": "maple-sidesria",
+      "attribute": "+8AD",
+      "ad": 8,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": "+10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": "3ad",
+      "ad": 3,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 3
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 30000,
+      "server": "maple-sidesria",
+      "attribute": "9AD",
+      "ad": 9,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 9
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": "8攻",
+      "ad": 8,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-03T00:00:00Z",
+      "p": 3500,
+      "server": "maple-sidesria",
+      "attribute": "3ad",
+      "ad": 3,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 3
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-03T00:00:00Z",
+      "p": 25000,
+      "server": "maple-sidesria",
+      "attribute": "11攻",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-03T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": "+9AD",
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": true,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-05T00:00:00Z",
+      "p": 15000,
+      "server": "maple-sidesria",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-05T00:00:00Z",
+      "p": 7500,
+      "server": "maple-sidesria",
+      "attribute": "+8ad",
+      "ad": 8,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-05T00:00:00Z",
+      "p": 12000,
+      "server": "maple-sidesria",
+      "attribute": "+10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-05T00:00:00Z",
+      "p": 20000,
+      "server": "maple-sidesria",
+      "attribute": "10攻",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-05T00:00:00Z",
+      "p": 31000,
+      "server": "maple-sidesria",
+      "attribute": "+11AD 11攻",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-05T00:00:00Z",
+      "p": 17000,
+      "server": "maple-gugu",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-06T00:00:00Z",
+      "p": 28000,
+      "server": "maple-sidesria",
+      "attribute": "+11AD",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-06T00:00:00Z",
+      "p": 8800,
+      "server": "maple-sidesria",
+      "attribute": "+3ad",
+      "ad": 3,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 3
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-06T00:00:00Z",
+      "p": 6500,
+      "server": "maple-sidesria",
+      "attribute": "+8ad",
+      "ad": 8,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-06T00:00:00Z",
+      "p": 9500,
+      "server": "maple-gugu",
+      "attribute": "9功",
+      "ad": 9,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 9
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 3500,
+      "server": "maple-sidesria",
+      "attribute": "7ad",
+      "ad": 7,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 7
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 6666,
+      "server": "maple-sidesria",
+      "attribute": "6AD",
+      "ad": 6,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 6
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 12500,
+      "server": "maple-sidesria",
+      "attribute": "+10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 18000,
+      "server": "maple-gugu",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 27000,
+      "server": "maple-sidesria",
+      "attribute": "11AD",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 5500,
+      "server": "maple-sidesria",
+      "attribute": "8AD",
+      "ad": 8,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 5200,
+      "server": "maple-sidesria",
+      "attribute": "8ad",
+      "ad": 8,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 14000,
+      "server": "maple-gugu",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-09T00:00:00Z",
+      "p": 4000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-09T00:00:00Z",
+      "p": 14000,
+      "server": "maple-sidesria",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-09T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": "9攻",
+      "ad": 9,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 9
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-09T00:00:00Z",
+      "p": 12000,
+      "server": "maple-sidesria",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-09T00:00:00Z",
+      "p": 12500,
+      "server": "maple-gugu",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 8800,
+      "server": "maple-sidesria",
+      "attribute": "+9攻擊力",
+      "ad": 9,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 9
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": "5AD",
+      "ad": 5,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 5
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": "+9攻",
+      "ad": 9,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 9
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 9000,
+      "server": "maple-sidesria",
+      "attribute": "5AD",
+      "ad": 5,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 5
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 14000,
+      "server": "maple-gugu",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 1550,
+      "server": "maple-gugu",
+      "attribute": "9敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 9
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "15命中"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 18000,
+      "server": "maple-gugu",
+      "attribute": "11AD",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 3100,
+      "server": "maple-sidesria",
+      "attribute": "3AD",
+      "ad": 3,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 3
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 13000,
+      "server": "maple-sidesria",
+      "attribute": "10攻",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 21000,
+      "server": "maple-sidesria",
+      "attribute": "11AD",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 7500,
+      "server": "maple-sidesria",
+      "attribute": "9ad",
+      "ad": 9,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 9
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 12500,
+      "server": "maple-sidesria",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 4100,
+      "server": "maple-sidesria",
+      "attribute": "+3攻",
+      "ad": 3,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 3
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 4000,
+      "server": "maple-sidesria",
+      "attribute": "3AD",
+      "ad": 3,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 3
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 5400,
+      "server": "maple-sidesria",
+      "attribute": "8AD",
+      "ad": 8,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-17T00:00:00Z",
+      "p": 2500,
+      "server": "maple-gugu",
+      "attribute": "+3攻",
+      "ad": 3,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 3
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-18T00:00:00Z",
+      "p": 19000,
+      "server": "maple-sidesria",
+      "attribute": "+11 AD",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-19T00:00:00Z",
+      "p": 5500,
+      "server": "maple-gugu",
+      "attribute": "10 AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-19T00:00:00Z",
+      "p": 5500,
+      "server": "maple-gugu",
+      "attribute": "10 AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-19T00:00:00Z",
+      "p": 5500,
+      "server": "maple-gugu",
+      "attribute": "10 AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-19T00:00:00Z",
+      "p": 3500,
+      "server": "maple-gugu",
+      "attribute": "8 AD",
+      "ad": 8,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-25T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": "11AD",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-25T00:00:00Z",
+      "p": 10500,
+      "server": "maple-sidesria",
+      "attribute": "11ad",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-31T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": "11攻",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-02T00:00:00Z",
+      "p": 6666,
+      "server": "maple-sidesria",
+      "attribute": "11攻",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-09T00:00:00Z",
+      "p": 14000,
+      "server": "maple-sidesria",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        },
+        {
+          "stat": "敏",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-09T00:00:00Z",
+      "p": 13888,
+      "server": "maple-sidesria",
+      "attribute": "11AD",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-13T00:00:00Z",
+      "p": 13500,
+      "server": "maple-sidesria",
+      "attribute": "11攻",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-14T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": "11攻",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-15T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": "8AD",
+      "ad": 8,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-15T00:00:00Z",
+      "p": 6500,
+      "server": "maple-sidesria",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-22T00:00:00Z",
+      "p": 5500,
+      "server": "maple-sidesria",
+      "attribute": "10AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-28T00:00:00Z",
+      "p": 4100,
+      "server": "maple-sidesria",
+      "attribute": "10攻",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "gl_0119": [
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 20500,
+      "server": "maple-sidesria",
+      "attribute": "11AD",
+      "ad": 11,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 11
+        },
+        {
+          "stat": "幸",
+          "value": 3
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-30T00:00:00Z",
+      "p": 38888,
+      "server": "maple-sidesria",
+      "attribute": "12攻",
+      "ad": 12,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 12
+        },
+        {
+          "stat": "幸",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-18T00:00:00Z",
+      "p": 7400,
+      "server": "maple-sidesria",
+      "attribute": "4幸 10 AD",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 4
+        },
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-21T00:00:00Z",
+      "p": 6600,
+      "server": "maple-sidesria",
+      "attribute": "3幸",
+      "ad": 10,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 3
+        },
+        {
+          "stat": "AD",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "pi_0026": [
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 6500,
+      "server": "maple-sidesria",
+      "attribute": "91攻",
+      "ad": 91,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 91
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 1000,
+      "server": "maple-sidesria",
+      "attribute": "6力",
+      "ad": 86,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "力",
+          "value": 6
+        },
+        {
+          "stat": "AD",
+          "value": 86
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-13T00:00:00Z",
+      "p": 2600,
+      "server": "maple-sidesria",
+      "attribute": "89AD",
+      "ad": 89,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 89
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-20T00:00:00Z",
+      "p": 6000,
+      "server": "maple-sidesria",
+      "attribute": "92AD",
+      "ad": 92,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 92
+        },
+        {
+          "stat": "力",
+          "value": 7
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ss_0013": [
+    {
+      "t": "2026-08-17T00:00:00Z",
+      "p": 4000,
+      "server": "maple-gugu",
+      "attribute": "37AP 8智",
+      "ad": null,
+      "ap": 37,
+      "stats": [
+        {
+          "stat": "AP",
+          "value": 37
+        },
+        {
+          "stat": "智",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-18T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": "98AP",
+      "ad": null,
+      "ap": 98,
+      "stats": [
+        {
+          "stat": "AP",
+          "value": 98
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-21T00:00:00Z",
+      "p": 3600,
+      "server": "maple-sidesria",
+      "attribute": "100ap",
+      "ad": null,
+      "ap": 100,
+      "stats": [
+        {
+          "stat": "AP",
+          "value": 100
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0056": [
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 15000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 9000,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-05T00:00:00Z",
+      "p": 22000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-11T00:00:00Z",
+      "p": 20000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0016": [
+    {
+      "t": "2026-08-26T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-29T00:00:00Z",
+      "p": 9000,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "bo_0014": [
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 6000,
+      "server": "maple-sidesria",
+      "attribute": "８９攻",
+      "ad": 89,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 89
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 5500,
+      "server": "maple-sidesria",
+      "attribute": "88AD",
+      "ad": 88,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 88
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-13T00:00:00Z",
+      "p": 4000,
+      "server": "maple-gugu",
+      "attribute": "80AD",
+      "ad": 80,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 80
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 3000,
+      "server": "maple-sidesria",
+      "attribute": "81ad",
+      "ad": 81,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 81
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-17T00:00:00Z",
+      "p": 11000,
+      "server": "maple-sidesria",
+      "attribute": "93AD",
+      "ad": 93,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 93
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-20T00:00:00Z",
+      "p": 1000,
+      "server": "maple-sidesria",
+      "attribute": "86AD",
+      "ad": 86,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 86
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "po_we061": [
+    {
+      "t": "2026-08-05T00:00:00Z",
+      "p": 4000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-06T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 6300,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 9500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 7000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-15T00:00:00Z",
+      "p": 7000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 7000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-23T00:00:00Z",
+      "p": 3000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-24T00:00:00Z",
+      "p": 3000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ag_0009": [
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 21000,
+      "server": "maple-sidesria",
+      "attribute": "31攻",
+      "ad": 31,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 31
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 60000,
+      "server": "maple-sidesria",
+      "attribute": "32功",
+      "ad": 32,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 32
+        },
+        {
+          "stat": "幸",
+          "value": 1
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-12T00:00:00Z",
+      "p": 4900,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-12T00:00:00Z",
+      "p": 39000,
+      "server": "maple-sidesria",
+      "attribute": "2幸",
+      "ad": 33,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 2
+        },
+        {
+          "stat": "AD",
+          "value": 33
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-12T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "28攻",
+      "ad": 28,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 28
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 4300,
+      "server": "maple-sidesria",
+      "attribute": "28攻",
+      "ad": 28,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 28
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-19T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "30攻",
+      "ad": 30,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 30
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-24T00:00:00Z",
+      "p": 6000,
+      "server": "maple-sidesria",
+      "attribute": "2幸",
+      "ad": 30,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 2
+        },
+        {
+          "stat": "AD",
+          "value": 30
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-15T00:00:00Z",
+      "p": 3000,
+      "server": "maple-sidesria",
+      "attribute": "30AD",
+      "ad": 30,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 30
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-16T00:00:00Z",
+      "p": 500,
+      "server": "maple-sidesria",
+      "attribute": "27攻",
+      "ad": 27,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 27
+        },
+        {
+          "stat": "幸",
+          "value": 1
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "bo_0016": [
+    {
+      "t": "2026-09-07T00:00:00Z",
+      "p": 2500,
+      "server": "maple-gugu",
+      "attribute": "83AD",
+      "ad": 83,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 83
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-16T00:00:00Z",
+      "p": 4000,
+      "server": "maple-sidesria",
+      "attribute": "93AD",
+      "ad": 93,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 93
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0055": [
+    {
+      "t": "2026-08-04T00:00:00Z",
+      "p": 13000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-03T00:00:00Z",
+      "p": 13000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-12T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": "2026/09/12",
+      "ad": 2026,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 2026
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0042": [
+    {
+      "t": "2026-08-06T00:00:00Z",
+      "p": 7500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 5500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-10T00:00:00Z",
+      "p": 500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "s2_0013": [
+    {
+      "t": "2026-08-18T00:00:00Z",
+      "p": 1300,
+      "server": "maple-sidesria",
+      "attribute": "5力",
+      "ad": 68,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "力",
+          "value": 5
+        },
+        {
+          "stat": "AD",
+          "value": 68
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-18T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": "8力",
+      "ad": 72,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "力",
+          "value": 8
+        },
+        {
+          "stat": "AD",
+          "value": 72
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-03T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": "6力 73攻",
+      "ad": 73,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "力",
+          "value": 6
+        },
+        {
+          "stat": "AD",
+          "value": 73
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0029": [
+    {
+      "t": "2026-08-06T00:00:00Z",
+      "p": 30000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 17000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-12T00:00:00Z",
+      "p": 15000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-13T00:00:00Z",
+      "p": 11000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 11500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 11000,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-15T00:00:00Z",
+      "p": 11000,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 18000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-16T00:00:00Z",
+      "p": 9500,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-29T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-30T00:00:00Z",
+      "p": 10000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-03T00:00:00Z",
+      "p": 1000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ss_0015": [
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 400,
+      "server": "maple-sidesria",
+      "attribute": "86AP",
+      "ad": null,
+      "ap": 86,
+      "stats": [
+        {
+          "stat": "AP",
+          "value": 86
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-29T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "108AP",
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": true,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-29T00:00:00Z",
+      "p": 500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "sw_0033": [
+    {
+      "t": "2026-08-29T00:00:00Z",
+      "p": 1500,
+      "server": "maple-sidesria",
+      "attribute": "93ad",
+      "ad": 93,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 93
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "st_0015": [
+    {
+      "t": "2026-08-28T00:00:00Z",
+      "p": 200,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ag_0024": [
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 5200,
+      "server": "maple-gugu",
+      "attribute": "39攻 4幸",
+      "ad": 39,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 39
+        },
+        {
+          "stat": "幸",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-15T00:00:00Z",
+      "p": 25000,
+      "server": "maple-sidesria",
+      "attribute": "41攻 4幸",
+      "ad": 41,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 41
+        },
+        {
+          "stat": "幸",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-17T00:00:00Z",
+      "p": 1888,
+      "server": "maple-sidesria",
+      "attribute": "+5幸",
+      "ad": 38,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 5
+        },
+        {
+          "stat": "AD",
+          "value": 38
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [
+        "7命中"
+      ],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-26T00:00:00Z",
+      "p": 1000,
+      "server": "maple-sidesria",
+      "attribute": "39ad",
+      "ad": 39,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 39
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "su_0015": [
+    {
+      "t": "2026-08-02T00:00:00Z",
+      "p": 3000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-03T00:00:00Z",
+      "p": 3500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 15000,
+      "server": "maple-gugu",
+      "attribute": "24敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 24
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-18T00:00:00Z",
+      "p": 40000,
+      "server": "maple-sidesria",
+      "attribute": "25敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 25
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-21T00:00:00Z",
+      "p": 5000,
+      "server": "maple-gugu",
+      "attribute": "20敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 20
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-26T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": "20敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 20
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-12T00:00:00Z",
+      "p": 2400,
+      "server": "maple-gugu",
+      "attribute": "20敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 20
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0085": [
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 9000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 9000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 7000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-23T00:00:00Z",
+      "p": 3000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "kn_0029": [
+    {
+      "t": "2026-08-20T00:00:00Z",
+      "p": 10500,
+      "server": "maple-sidesria",
+      "attribute": "78AD",
+      "ad": 78,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 78
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-03T00:00:00Z",
+      "p": 3000,
+      "server": "maple-gugu",
+      "attribute": "85AD 4幸",
+      "ad": 85,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 85
+        },
+        {
+          "stat": "幸",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-23T00:00:00Z",
+      "p": 5000,
+      "server": "maple-gugu",
+      "attribute": "80ad",
+      "ad": 80,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 80
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ca_0001": [
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 7500,
+      "server": "maple-gugu",
+      "attribute": "10智",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "智",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 4500,
+      "server": "maple-sidesria",
+      "attribute": "8力",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "力",
+          "value": 8
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 9600,
+      "server": "maple-gugu",
+      "attribute": "10敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 2500,
+      "server": "maple-gugu",
+      "attribute": "4敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 4
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-19T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "+10力",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "力",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-31T00:00:00Z",
+      "p": 3000,
+      "server": "maple-gugu",
+      "attribute": "10敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-09-08T00:00:00Z",
+      "p": 4000,
+      "server": "maple-gugu",
+      "attribute": "10敏",
+      "ad": null,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "敏",
+          "value": 10
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ss_0001": [
+    {
+      "t": "2026-08-19T00:00:00Z",
+      "p": 3000,
+      "server": "maple-sidesria",
+      "attribute": "49AP",
+      "ad": null,
+      "ap": 49,
+      "stats": [
+        {
+          "stat": "AP",
+          "value": 49
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "s2_0015": [
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 3200,
+      "server": "maple-gugu",
+      "attribute": "7力",
+      "ad": 87,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "力",
+          "value": 7
+        },
+        {
+          "stat": "AD",
+          "value": 87
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-18T00:00:00Z",
+      "p": 1500,
+      "server": "maple-sidesria",
+      "attribute": "84ad",
+      "ad": 84,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 84
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0035": [
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-12T00:00:00Z",
+      "p": 3500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-12T00:00:00Z",
+      "p": 3500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "sw_0012": [
+    {
+      "t": "2026-08-04T00:00:00Z",
+      "p": 2500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-04T00:00:00Z",
+      "p": 2500,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-04T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-04T00:00:00Z",
+      "p": 1500,
+      "server": "maple-sidesria",
+      "attribute": "53魔攻",
+      "ad": null,
+      "ap": 53,
+      "stats": [
+        {
+          "stat": "AP",
+          "value": 53
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-04T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": "52ap",
+      "ad": null,
+      "ap": 52,
+      "stats": [
+        {
+          "stat": "AP",
+          "value": 52
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-12T00:00:00Z",
+      "p": 2500,
+      "server": "maple-sidesria",
+      "attribute": "56AP",
+      "ad": null,
+      "ap": 56,
+      "stats": [
+        {
+          "stat": "AP",
+          "value": 56
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "kn_0025": [
+    {
+      "t": "2026-08-14T00:00:00Z",
+      "p": 1200,
+      "server": "maple-sidesria",
+      "attribute": "+7幸",
+      "ad": 78,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "幸",
+          "value": 7
+        },
+        {
+          "stat": "AD",
+          "value": 78
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "bo_0012": [
+    {
+      "t": "2026-08-11T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": "78ad",
+      "ad": 78,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 78
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0076": [
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 400,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0047": [
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 2000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 4400,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0011": [
+    {
+      "t": "2026-08-07T00:00:00Z",
+      "p": 8000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0051": [
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 5000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "st_0014": [
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 11123,
+      "server": "maple-sidesria",
+      "attribute": "93AP",
+      "ad": null,
+      "ap": 93,
+      "stats": [
+        {
+          "stat": "AP",
+          "value": 93
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "cash_0080": [
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 200,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "po_we063": [
+    {
+      "t": "2026-08-08T00:00:00Z",
+      "p": 60000,
+      "server": "maple-sidesria",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ar_0017": [
+    {
+      "t": "2026-08-17T00:00:00Z",
+      "p": 5000,
+      "server": "maple-gugu",
+      "attribute": "74AD",
+      "ad": 74,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 74
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "sw_0032": [
+    {
+      "t": "2026-08-10T00:00:00Z",
+      "p": 1100,
+      "server": "maple-gugu",
+      "attribute": null,
+      "ad": null,
+      "ap": null,
+      "stats": [],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ],
+  "ar_0002": [
+    {
+      "t": "2026-08-03T00:00:00Z",
+      "p": 1000,
+      "server": "maple-gugu",
+      "attribute": "54AD",
+      "ad": 54,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 54
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    },
+    {
+      "t": "2026-08-03T00:00:00Z",
+      "p": 700,
+      "server": "maple-gugu",
+      "attribute": "53AD",
+      "ad": 53,
+      "ap": null,
+      "stats": [
+        {
+          "stat": "AD",
+          "value": 53
+        }
+      ],
+      "statsAmbiguous": false,
+      "statsExtra": [],
+      "originalPrice": null,
+      "quantity": null,
+      "quantifier": null,
+      "source": "discord-mapleworld",
+      "currency": "TWD"
+    }
+  ]
+}
