@@ -1,1 +1,1 @@
-{"updatedAt":"2026-12-31T22:30:02+08:00","spotRatio":38182.0,"spotSampleSize":1,"ratio24hAgo":37000.0,"ratio7dAgo":31625.0,"percentile":100.0,"range":{"min":38182.0,"max":38182.0},"percentileWindowHours":12,"dailyChangeRate7d":0.027282131687255573,"trendDays":7}
+{"updatedAt":"2026-12-31T23:30:02+08:00","spotRatio":33152.0,"spotSampleSize":4,"ratio24hAgo":37000.0,"ratio7dAgo":31625.0,"percentile":75.0,"range":{"min":30304.0,"max":38182.0},"percentileWindowHours":12,"dailyChangeRate7d":0.006759183664767576,"trendDays":7}
